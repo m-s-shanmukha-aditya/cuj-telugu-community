@@ -1,8 +1,8 @@
 /* TEAM */
 Founder: Munukutla Sri Shanmukha Aditya
-LinkedIn: https://linkedin.com/in/munukutla-sri-shanmukha-aditya-07891529b
-GitHub: https://github.com/msaditya1510
+LinkedIn: https://linkedin.com/in/munukutla-sri-shanmukha-aditya
+GitHub: https://github.com/m-s-shanmukha-aditya
 
 /* SITE */
-Last update: 2026/07/12
+Last update: 2026/11/27
 Language: Telugu, English
